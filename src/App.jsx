@@ -36,6 +36,7 @@ export default function App() {
     };
   }, []);
 
+  
   async function addItem(name) {
     const res = await fetch('/api/items', {
       method: 'POST',
