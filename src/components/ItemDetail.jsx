@@ -6,14 +6,13 @@ export default function ItemDetail({ item, onBack }) {
         Back to list
       </button>
       <h2>{name}</h2>
-      <dl>
+      <ul>
         {Object.entries(rest).map(([key, value]) => (
-          <div key={key}>
-            <dt>{key}</dt>
-            <dd>{typeof value === 'object' ? JSON.stringify(value) : String(value)}</dd>
-          </div>
+          <li key={key}>
+            {key}: {typeof value === 'object' ? JSON.stringify(value) : String(value)}
+          </li>
         ))}
-      </dl>
+      </ul>
     </section>
   );
 }
